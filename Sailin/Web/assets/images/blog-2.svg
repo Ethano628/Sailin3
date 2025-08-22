@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <!-- 博客图片2：如何选择适合您项目的金属丝网 -->
+  <rect width="800" height="600" fill="#f5f5f5"/>
+  
+  <!-- 背景 -->
+  <rect x="100" y="100" width="600" height="400" fill="#E8E8E8" rx="10" ry="10"/>
+  
+  <!-- 标题 -->
+  <text x="400" y="550" font-family="Arial" font-size="24" text-anchor="middle" fill="#333333">如何选择适合您项目的金属丝网</text>
+  
+  <!-- 不同类型的金属丝网展示 -->
+  <g>
+    <!-- 网格1：细密网格 -->
+    <g transform="translate(150, 150)">
+      <rect x="0" y="0" width="150" height="150" fill="#C0C0C0" stroke="#333333" stroke-width="2"/>
+      
+      <!-- 细密网格线 -->
+      <g stroke="#333333" stroke-width="0.5">
+        <!-- 水平线 -->
+        <line x1="0" y1="10" x2="150" y2="10"/>
+        <line x1="0" y1="20" x2="150" y2="20"/>
+        <line x1="0" y1="30" x2="150" y2="30"/>
+        <line x1="0" y1="40" x2="150" y2="40"/>
+        <line x1="0" y1="50" x2="150" y2="50"/>
+        <line x1="0" y1="60" x2="150" y2="60"/>
+        <line x1="0" y1="70" x2="150" y2="70"/>
+        <line x1="0" y1="80" x2="150" y2="80"/>
+        <line x1="0" y1="90" x2="150" y2="90"/>
+        <line x1="0" y1="100" x2="150" y2="100"/>
+        <line x1="0" y1="110" x2="150" y2="110"/>
+        <line x1="0" y1="120" x2="150" y2="120"/>
+        <line x1="0" y1="130" x2="150" y2="130"/>
+        <line x1="0" y1="140" x2="150" y2="140"/>
+        
+        <!-- 垂直线 -->
+        <line x1="10" y1="0" x2="10" y2="150"/>
+        <line x1="20" y1="0" x2="20" y2="150"/>
+        <line x1="30" y1="0" x2="30" y2="150"/>
+        <line x1="40" y1="0" x2="40" y2="150"/>
+        <line x1="50" y1="0" x2="50" y2="150"/>
+        <line x1="60" y1="0" x2="60" y2="150"/>
+        <line x1="70" y1="0" x2="70" y2="150"/>
+        <line x1="80" y1="0" x2="80" y2="150"/>
+        <line x1="90" y1="0" x2="90" y2="150"/>
+        <line x1="100" y1="0" x2="100" y2="150"/>
+        <line x1="110" y1="0" x2="110" y2="150"/>
+        <line x1="120" y1="0" x2="120" y2="150"/>
+        <line x1="130" y1="0" x2="130" y2="150"/>
+        <line x1="140" y1="0" x2="140" y2="150"/>
+      </g>
+      
+      <!-- 标签 -->
+      <text x="75" y="170" font-family="Arial" font-size="14" text-anchor="middle" fill="#333333">细密网格</text>
+    </g>
+    
+    <!-- 网格2：中等网格 -->
+    <g transform="translate(325, 150)">
+      <rect x="0" y="0" width="150" height="150" fill="#A8A9AD" stroke="#333333" stroke-width="2"/>
+      
+      <!-- 中等网格线 -->
+      <g stroke="#333333" stroke-width="1">
+        <!-- 水平线 -->
+        <line x1="0" y1="25" x2="150" y2="25"/>
+        <line x1="0" y1="50" x2="150" y2="50"/>
+        <line x1="0" y1="75" x2="150" y2="75"/>
+        <line x1="0" y1="100" x2="150" y2="100"/>
+        <line x1="0" y1="125" x2="150" y2="125"/>
+        
+        <!-- 垂直线 -->
+        <line x1="25" y1="0" x2="25" y2="150"/>
+        <line x1="50" y1="0" x2="50" y2="150"/>
+        <line x1="75" y1="0" x2="75" y2="150"/>
+        <line x1="100" y1="0" x2="100" y2="150"/>
+        <line x1="125" y1="0" x2="125" y2="150"/>
+      </g>
+      
+      <!-- 标签 -->
+      <text x="75" y="170" font-family="Arial" font-size="14" text-anchor="middle" fill="#333333">中等网格</text>
+    </g>
+    
+    <!-- 网格3：粗网格 -->
+    <g transform="translate(500, 150)">
+      <rect x="0" y="0" width="150" height="150" fill="#4682B4" stroke="#333333" stroke-width="2"/>
+      
+      <!-- 粗网格线 -->
+      <g stroke="#FFFFFF" stroke-width="2">
+        <!-- 水平线 -->
+        <line x1="0" y1="37.5" x2="150" y2="37.5"/>
+        <line x1="0" y1="75" x2="150" y2="75"/>
+        <line x1="0" y1="112.5" x2="150" y2="112.5"/>
+        
+        <!-- 垂直线 -->
+        <line x1="37.5" y1="0" x2="37.5" y2="150"/>
+        <line x1="75" y1="0" x2="75" y2="150"/>
+        <line x1="112.5" y1="0" x2="112.5" y2="150"/>
+      </g>
+      
+      <!-- 标签 -->
+      <text x="75" y="170" font-family="Arial" font-size="14" text-anchor="middle" fill="#333333">粗网格</text>
+    </g>
+  </g>
+  
+  <!-- 选择指南图标 -->
+  <g transform="translate(325, 350)">
+    <!-- 放大镜 -->
+    <circle cx="0" cy="0" r="50" fill="none" stroke="#333333" stroke-width="3"/>
+    <line x1="35" y1="35" x2="75" y2="75" stroke="#333333" stroke-width="5"/>
+    
+    <!-- 测量尺 -->
+    <rect x="-100" y="-10" width="80" height="20" fill="#FFEB3B"/>
+    <line x1="-100" y1="-10" x2="-100" y2="10" stroke="#333333" stroke-width="1"/>
+    <line x1="-90" y1="-10" x2="-90" y2="10" stroke="#333333" stroke-width="1"/>
+    <line x1="-80" y1="-10" x2="-80" y2="10" stroke="#333333" stroke-width="1"/>
+    <line x1="-70" y1="-10" x2="-70" y2="10" stroke="#333333" stroke-width="1"/>
+    <line x1="-60" y1="-10" x2="-60" y2="10" stroke="#333333" stroke-width="1"/>
+    <line x1="-50" y1="-10" x2="-50" y2="10" stroke="#333333" stroke-width="1"/>
+    <line x1="-40" y1="-10" x2="-40" y2="10" stroke="#333333" stroke-width="1"/>
+    <line x1="-30" y1="-10" x2="-30" y2="10" stroke="#333333" stroke-width="1"/>
+    <line x1="-20" y1="-10" x2="-20" y2="10" stroke="#333333" stroke-width="1"/>
+    
+    <!-- 材质图标 -->
+    <g transform="translate(100, 0)">
+      <circle cx="0" cy="0" r="30" fill="#C0C0C0"/>
+      <text x="0" y="5" font-family="Arial" font-size="14" text-anchor="middle" fill="#333333">材质</text>
+    </g>
+  </g>
+</svg>

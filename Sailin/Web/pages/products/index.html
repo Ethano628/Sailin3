@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sailin金属丝网和五金配件 - 高品质产品分类，包括不锈钢丝网、铁丝网、铝合金丝网等多种规格和用途的金属丝网产品">
+  <title>产品分类 - Sailin金属丝网和五金配件</title>
+  
+  <!-- 引入CSS文件 -->
+  <link rel="stylesheet" href="../../assets/css/styles.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/products.css">
+  
+  <!-- 引入字体图标 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- 网站图标 -->
+  <link rel="icon" href="../../assets/images/favicon.ico" type="image/x-icon">
+</head>
+<body>
+  <!-- 头部导航 -->
+  <sailin-header></sailin-header>
+  
+  <!-- 主要内容 -->
+  <main>
+    <!-- 面包屑导航 -->
+    <div class="breadcrumb-container">
+      <div class="container">
+        <ul class="breadcrumb">
+          <li><a href="../../index.html">首页</a></li>
+          <li class="active">产品分类</li>
+        </ul>
+      </div>
+    </div>
+    
+    <!-- 产品分类标题 -->
+    <section class="category-header">
+      <div class="container">
+        <h1>金属丝网产品</h1>
+        <p>Sailin提供各种高品质金属丝网和五金配件，满足建筑、工业、农业和家居等多种应用场景的需求。我们的产品采用优质原材料制造，确保耐用性和可靠性。</p>
+      </div>
+    </section>
+    
+    <!-- 产品筛选和列表区域 -->
+    <section class="products-section">
+      <div class="container">
+        <div class="products-container">
+          <!-- 筛选侧边栏 -->
+          <aside class="filter-sidebar">
+            <div class="filter-header">
+              <h3>筛选条件</h3>
+              <button class="filter-toggle-mobile" id="filterToggle">
+                <i class="fas fa-filter"></i> 筛选
+              </button>
+            </div>
+            
+            <div class="filter-body" id="filterBody">
+              <!-- 产品类别筛选 -->
+              <div class="filter-group">
+                <h4>产品类别</h4>
+                <ul class="filter-list">
+                  <li>
+                    <label class="checkbox-container">
+                      <input type="checkbox" name="category" value="stainless-steel">
+                      <span class="checkmark"></span>
+                      不锈钢丝网
+                    </label>
+                  </li>
+                  <li>
+                    <label class="checkbox-container">
+                      <input type="checkbox" name="category" value="galvanized">
+                      <span class="checkmark"></span>
+                      镀锌铁丝网
+                    </label>
+                  </li>
+                  <li>
+                    <label class="checkbox-container">
+                      <input type="checkbox" name="category" value="aluminum">
+                      <span class="checkmark"></span>
+                      铝合金丝网
+                    </label>
+                  </li>
+                  <li>
+                    <label class="checkbox-container">
+                      <input type="checkbox" name="category" value="copper">
+                      <span class="checkmark"></span>
+                      铜丝网
+                    </label>
+                  </li>
+                  <li>
+                    <label class="checkbox-container">
+                      <input type="checkbox" name="category" value="hardware">
+                      <span class="checkmark"></span>
+                      五金配件
+                    </label>
+                  </li>
+                </ul>
+              </div>
+              
+              <!-- 应用场景筛选 -->
+              <div class="filter-group">
+                <h4>应用场景</h4>
+                <ul class="filter-list">
+                  <li>
+                    <label class="checkbox-container">
+                      <input type="checkbox" name="application" value="construction">
+                      <span class="checkmark"></span>
+                      建筑工程
+                    </label>
+                  </li>
+                  <li>
+                    <label class="checkbox-container">
+                      <input type="checkbox" name="application" value="industrial">
+                      <span class="checkmark"></span>
+                      工业过滤
+                    </label>
+                  </li>
+                  <li>
+                    <label class="checkbox-container">
+                      <input type="checkbox" name="application" value="agriculture">
+                      <span class="checkmark"></span>
+                      农业养殖
+                    </label>
+                  </li>
+                  <li>
+                    <label class="checkbox-container">
+                      <input type="checkbox" name="application" value="security">
+                      <span class="checkmark"></span>
+                      安全防护
+                    </label>
+                  </li>
+                  <li>
+                    <label class="checkbox-container">
+                      <input type="checkbox" name="application" value="decoration">
+                      <span class="checkmark"></span>
+                      装饰装修
+                    </label>
+                  </li>
+                </ul>
+              </div>
+              
+              <!-- 材质筛选 -->
+              <div class="filter-group">
+                <h4>材质</h4>
+                <ul class="filter-list">
+                  <li>
+                    <label class="checkbox-container">
+                      <input type="checkbox" name="material" value="304">
+                      <span class="checkmark"></span>
+                      304不锈钢
+                    </label>
+                  </li>
+                  <li>
+                    <label class="checkbox-container">
+                      <input type="checkbox" name="material" value="316">
+                      <span class="checkmark"></span>
+                      316不锈钢
+                    </label>
+                  </li>
+                  <li>
+                    <label class="checkbox-container">
+                      <input type="checkbox" name="material" value="carbon-steel">
+                      <span class="checkmark"></span>
+                      碳钢
+                    </label>
+                  </li>
+                  <li>
+                    <label class="checkbox-container">
+                      <input type="checkbox" name="material" value="aluminum-alloy">
+                      <span class="checkmark"></span>
+                      铝合金
+                    </label>
+                  </li>
+                  <li>
+                    <label class="checkbox-container">
+                      <input type="checkbox" name="material" value="copper-alloy">
+                      <span class="checkmark"></span>
+                      铜合金
+                    </label>
+                  </li>
+                </ul>
+              </div>
+              
+              <!-- 价格范围筛选 -->
+              <div class="filter-group">
+                <h4>价格范围</h4>
+                <div class="price-range">
+                  <div class="range-slider">
+                    <input type="range" min="0" max="1000" value="0" class="range-min" id="range-min">
+                    <input type="range" min="0" max="1000" value="1000" class="range-max" id="range-max">
+                    <div class="slider-track"></div>
+                  </div>
+                  <div class="price-inputs">
+                    <div class="field">
+                      <span>¥</span>
+                      <input type="number" class="input-min" value="0" id="input-min">
+                    </div>
+                    <div class="separator">-</div>
+                    <div class="field">
+                      <span>¥</span>
+                      <input type="number" class="input-max" value="1000" id="input-max">
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- 筛选按钮 -->
+              <div class="filter-actions">
+                <button class="btn btn-primary" id="applyFilter">应用筛选</button>
+                <button class="btn btn-outline" id="resetFilter">重置</button>
+              </div>
+            </div>
+          </aside>
+          
+          <!-- 产品列表区域 -->
+          <div class="products-list-container">
+            <!-- 排序和视图切换 -->
+            <div class="products-toolbar">
+              <div class="products-count">
+                <span>显示 <strong>1-12</strong> 个产品，共 <strong>36</strong> 个产品</span>
+              </div>
+              
+              <div class="products-sort">
+                <label for="sort-by">排序方式：</label>
+                <select id="sort-by" class="sort-select">
+                  <option value="popularity">按热门程度</option>
+                  <option value="price-low">价格从低到高</option>
+                  <option value="price-high">价格从高到低</option>
+                  <option value="newest">最新产品</option>
+                </select>
+              </div>
+              
+              <div class="view-switcher">
+                <button class="view-btn active" data-view="grid">
+                  <i class="fas fa-th"></i>
+                </button>
+                <button class="view-btn" data-view="list">
+                  <i class="fas fa-list"></i>
+                </button>
+              </div>
+            </div>
+            
+            <!-- 产品列表 -->
+            <div class="products-grid" id="productsContainer">
+              <!-- 产品项 1 -->
+              <div class="product-item">
+                <div class="product-image">
+                  <a href="../product-detail/stainless-steel-wire-mesh.html">
+                    <img src="../../assets/images/products/stainless-steel-wire-mesh.svg" alt="不锈钢丝网">
+                  </a>
+                  <div class="product-badges">
+                    <span class="badge badge-new">新品</span>
+                  </div>
+                  <div class="product-actions">
+                    <button class="action-btn add-to-cart" title="添加到购物车">
+                      <i class="fas fa-shopping-cart"></i>
+                    </button>
+                    <button class="action-btn add-to-wishlist" title="添加到收藏">
+                      <i class="far fa-heart"></i>
+                    </button>
+                    <button class="action-btn quick-view" title="快速查看">
+                      <i class="fas fa-eye"></i>
+                    </button>
+                  </div>
+                </div>
+                <div class="product-content">
+                  <h3 class="product-title">
+                    <a href="../product-detail/stainless-steel-wire-mesh.html">304不锈钢丝网</a>
+                  </h3>
+                  <div class="product-meta">
+                    <span class="product-category">不锈钢丝网</span>
+                    <span class="product-code">产品编号: SS-WM-304</span>
+                  </div>
+                  <div class="product-description">
+                    <p>高品质304不锈钢丝网，耐腐蚀，适用于工业过滤、建筑装饰等多种场景。</p>
+                  </div>
+                  <div class="product-bottom">
+                    <div class="product-price">
+                      <span class="price">¥120.00</span>
+                      <span class="price-unit">/ 平方米</span>
+                    </div>
+                    <div class="product-stock in-stock">
+                      <i class="fas fa-check-circle"></i> 有库存
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- 产品项 2 -->
+              <div class="product-item">
+                <div class="product-image">
+                  <a href="../product-detail/galvanized-wire-mesh.html">
+                    <img src="../../assets/images/products/metal-woven-mesh.svg" alt="镀锌铁丝网">
+                  </a>
+                  <div class="product-badges">
+                    <span class="badge badge-sale">促销</span>
+                  </div>
+                  <div class="product-actions">
+                    <button class="action-btn add-to-cart" title="添加到购物车">
+                      <i class="fas fa-shopping-cart"></i>
+                    </button>
+                    <button class="action-btn add-to-wishlist" title="添加到收藏">
+                      <i class="far fa-heart"></i>
+                    </button>
+                    <button class="action-btn quick-view" title="快速查看">
+                      <i class="fas fa-eye"></i>
+                    </button>
+                  </div>
+                </div>
+                <div class="product-content">
+                  <h3 class="product-title">
+                    <a href="../product-detail/galvanized-wire-mesh.html">热镀锌铁丝网</a>
+                  </h3>
+                  <div class="product-meta">
+                    <span class="product-category">镀锌铁丝网</span>
+                    <span class="product-code">产品编号: GZ-WM-001</span>
+                  </div>
+                  <div class="product-description">
+                    <p>热镀锌处理，防腐蚀性能优异，适用于农业围栏、建筑安全防护等场景。</p>
+                  </div>
+                  <div class="product-bottom">
+                    <div class="product-price">
+                      <span class="price-old">¥85.00</span>
+                      <span class="price">¥68.00</span>
+                      <span class="price-unit">/ 平方米</span>
+                    </div>
+                    <div class="product-stock in-stock">
+                      <i class="fas fa-check-circle"></i> 有库存
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- 产品项 3 -->
+              <div class="product-item">
+                <div class="product-image">
+                  <a href="../product-detail/aluminum-wire-mesh.html">
+                    <img src="../../assets/images/products/filter-mesh.svg" alt="铝合金丝网">
+                  </a>
+                  <div class="product-actions">
+                    <button class="action-btn add-to-cart" title="添加到购物车">
+                      <i class="fas fa-shopping-cart"></i>
+                    </button>
+                    <button class="action-btn add-to-wishlist" title="添加到收藏">
+                      <i class="far fa-heart"></i>
+                    </button>
+                    <button class="action-btn quick-view" title="快速查看">
+                      <i class="fas fa-eye"></i>
+                    </button>
+                  </div>
+                </div>
+                <div class="product-content">
+                  <h3 class="product-title">
+                    <a href="../product-detail/aluminum-wire-mesh.html">铝合金窗纱网</a>
+                  </h3>
+                  <div class="product-meta">
+                    <span class="product-category">铝合金丝网</span>
+                    <span class="product-code">产品编号: AL-WM-002</span>
+                  </div>
+                  <div class="product-description">
+                    <p>轻质铝合金材质，防蚊虫，透气性好，适用于家居窗户、阳台等场所。</p>
+                  </div>
+                  <div class="product-bottom">
+                    <div class="product-price">
+                      <span class="price">¥95.00</span>
+                      <span class="price-unit">/ 平方米</span>
+                    </div>
+                    <div class="product-stock in-stock">
+                      <i class="fas fa-check-circle"></i> 有库存
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- 产品项 4 -->
+              <div class="product-item">
+                <div class="product-image">
+                  <a href="../product-detail/copper-wire-mesh.html">
+                    <img src="../../assets/images/products/copper-wire-mesh.jpg" alt="铜丝网">
+                  </a>
+                  <div class="product-actions">
+                    <button class="action-btn add-to-cart" title="添加到购物车">
+                      <i class="fas fa-shopping-cart"></i>
+                    </button>
+                    <button class="action-btn add-to-wishlist" title="添加到收藏">
+                      <i class="far fa-heart"></i>
+                    </button>
+                    <button class="action-btn quick-view" title="快速查看">
+                      <i class="fas fa-eye"></i>
+                    </button>
+                  </div>
+                </div>
+                <div class="product-content">
+                  <h3 class="product-title">
+                    <a href="../product-detail/copper-wire-mesh.html">紫铜丝网</a>
+                  </h3>
+                  <div class="product-meta">
+                    <span class="product-category">铜丝网</span>
+                    <span class="product-code">产品编号: CU-WM-003</span>
+                  </div>
+                  <div class="product-description">
+                    <p>优质紫铜材质，导电性能优异，适用于电磁屏蔽、电子设备防护等场景。</p>
+                  </div>
+                  <div class="product-bottom">
+                    <div class="product-price">
+                      <span class="price">¥180.00</span>
+                      <span class="price-unit">/ 平方米</span>
+                    </div>
+                    <div class="product-stock in-stock">
+                      <i class="fas fa-check-circle"></i> 有库存
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- 产品项 5 -->
+              <div class="product-item">
+                <div class="product-image">
+                  <a href="../product-detail/welded-wire-mesh.html">
+                    <img src="../../assets/images/products/welded-wire-mesh.jpg" alt="电焊网">
+                  </a>
+                  <div class="product-badges">
+                    <span class="badge badge-hot">热销</span>
+                  </div>
+                  <div class="product-actions">
+                    <button class="action-btn add-to-cart" title="添加到购物车">
+                      <i class="fas fa-shopping-cart"></i>
+                    </button>
+                    <button class="action-btn add-to-wishlist" title="添加到收藏">
+                      <i class="far fa-heart"></i>
+                    </button>
+                    <button class="action-btn quick-view" title="快速查看">
+                      <i class="fas fa-eye"></i>
+                    </button>
+                  </div>
+                </div>
+                <div class="product-content">
+                  <h3 class="product-title">
+                    <a href="../product-detail/welded-wire-mesh.html">镀锌电焊网</a>
+                  </h3>
+                  <div class="product-meta">
+                    <span class="product-category">镀锌铁丝网</span>
+                    <span class="product-code">产品编号: GZ-WM-005</span>
+                  </div>
+                  <div class="product-description">
+                    <p>点焊工艺，结构牢固，网面平整，适用于建筑、园林、养殖等多种场景。</p>
+                  </div>
+                  <div class="product-bottom">
+                    <div class="product-price">
+                      <span class="price">¥75.00</span>
+                      <span class="price-unit">/ 平方米</span>
+                    </div>
+                    <div class="product-stock in-stock">
+                      <i class="fas fa-check-circle"></i> 有库存
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- 产品项 6 -->
+              <div class="product-item">
+                <div class="product-image">
+                  <a href="../product-detail/hardware-fittings.html">
+                    <img src="../../assets/images/products/hardware-fittings.jpg" alt="五金配件">
+                  </a>
+                  <div class="product-actions">
+                    <button class="action-btn add-to-cart" title="添加到购物车">
+                      <i class="fas fa-shopping-cart"></i>
+                    </button>
+                    <button class="action-btn add-to-wishlist" title="添加到收藏">
+                      <i class="far fa-heart"></i>
+                    </button>
+                    <button class="action-btn quick-view" title="快速查看">
+                      <i class="fas fa-eye"></i>
+                    </button>
+                  </div>
+                </div>
+                <div class="product-content">
+                  <h3 class="product-title">
+                    <a href="../product-detail/hardware-fittings.html">不锈钢紧固件套装</a>
+                  </h3>
+                  <div class="product-meta">
+                    <span class="product-category">五金配件</span>
+                    <span class="product-code">产品编号: HW-FT-001</span>
+                  </div>
+                  <div class="product-description">
+                    <p>304不锈钢材质，包含螺丝、螺母、垫片等多种规格，适用于丝网安装固定。</p>
+                  </div>
+                  <div class="product-bottom">
+                    <div class="product-price">
+                      <span class="price">¥150.00</span>
+                      <span class="price-unit">/ 套</span>
+                    </div>
+                    <div class="product-stock in-stock">
+                      <i class="fas fa-check-circle"></i> 有库存
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- 产品项 7 -->
+              <div class="product-item">
+                <div class="product-image">
+                  <a href="../product-detail/expanded-metal-mesh.html">
+                    <img src="../../assets/images/products/expanded-metal-mesh.jpg" alt="钢板网">
+                  </a>
+                  <div class="product-actions">
+                    <button class="action-btn add-to-cart" title="添加到购物车">
+                      <i class="fas fa-shopping-cart"></i>
+                    </button>
+                    <button class="action-btn add-to-wishlist" title="添加到收藏">
+                      <i class="far fa-heart"></i>
+                    </button>
+                    <button class="action-btn quick-view" title="快速查看">
+                      <i class="fas fa-eye"></i>
+                    </button>
+                  </div>
+                </div>
+                <div class="product-content">
+                  <h3 class="product-title">
+                    <a href="../product-detail/expanded-metal-mesh.html">镀锌钢板网</a>
+                  </h3>
+                  <div class="product-meta">
+                    <span class="product-category">镀锌铁丝网</span>
+                    <span class="product-code">产品编号: GZ-EM-001</span>
+                  </div>
+                  <div class="product-description">
+                    <p>菱形网孔，强度高，适用于工业平台、走道、防护栏等场景。</p>
+                  </div>
+                  <div class="product-bottom">
+                    <div class="product-price">
+                      <span class="price">¥110.00</span>
+                      <span class="price-unit">/ 平方米</span>
+                    </div>
+                    <div class="product-stock in-stock">
+                      <i class="fas fa-check-circle"></i> 有库存
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- 产品项 8 -->
+              <div class="product-item">
+                <div class="product-image">
+                  <a href="../product-detail/chain-link-fence.html">
+                    <img src="../../assets/images/products/chain-link-fence.jpg" alt="勾花网">
+                  </a>
+                  <div class="product-actions">
+                    <button class="action-btn add-to-cart" title="添加到购物车">
+                      <i class="fas fa-shopping-cart"></i>
+                    </button>
+                    <button class="action-btn add-to-wishlist" title="添加到收藏">
+                      <i class="far fa-heart"></i>
+                    </button>
+                    <button class="action-btn quick-view" title="快速查看">
+                      <i class="fas fa-eye"></i>
+                    </button>
+                  </div>
+                </div>
+                <div class="product-content">
+                  <h3 class="product-title">
+                    <a href="../product-detail/chain-link-fence.html">PVC包塑勾花网</a>
+                  </h3>
+                  <div class="product-meta">
+                    <span class="product-category">镀锌铁丝网</span>
+                    <span class="product-code">产品编号: PVC-CL-002</span>
+                  </div>
+                  <div class="product-description">
+                    <p>PVC包塑处理，防腐蚀性能更佳，适用于运动场、小区围栏等场景。</p>
+                  </div>
+                  <div class="product-bottom">
+                    <div class="product-price">
+                      <span class="price">¥88.00</span>
+                      <span class="price-unit">/ 平方米</span>
+                    </div>
+                    <div class="product-stock in-stock">
+                      <i class="fas fa-check-circle"></i> 有库存
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- 产品项 9 -->
+              <div class="product-item">
+                <div class="product-image">
+                  <a href="../product-detail/crimped-wire-mesh.html">
+                    <img src="../../assets/images/products/crimped-wire-mesh.jpg" alt="轧花网">
+                  </a>
+                  <div class="product-actions">
+                    <button class="action-btn add-to-cart" title="添加到购物车">
+                      <i class="fas fa-shopping-cart"></i>
+                    </button>
+                    <button class="action-btn add-to-wishlist" title="添加到收藏">
+                      <i class="far fa-heart"></i>
+                    </button>
+                    <button class="action-btn quick-view" title="快速查看">
+                      <i class="fas fa-eye"></i>
+                    </button>
+                  </div>
+                </div>
+                <div class="product-content">
+                  <h3 class="product-title">
+                    <a href="../product-detail/crimped-wire-mesh.html">不锈钢轧花网</a>
+                  </h3>
+                  <div class="product-meta">
+                    <span class="product-category">不锈钢丝网</span>
+                    <span class="product-code">产品编号: SS-CW-001</span>
+                  </div>
+                  <div class="product-description">
+                    <p>网面平整，强度高，适用于矿山筛分、工业过滤等场景。</p>
+                  </div>
+                  <div class="product-bottom">
+                    <div class="product-price">
+                      <span class="price">¥135.00</span>
+                      <span class="price-unit">/ 平方米</span>
+                    </div>
+                    <div class="product-stock in-stock">
+                      <i class="fas fa-check-circle"></i> 有库存
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- 产品项 10 -->
+              <div class="product-item">
+                <div class="product-image">
+                  <a href="../product-detail/perforated-metal-sheet.html">
+                    <img src="../../assets/images/products/perforated-metal-sheet.jpg" alt="冲孔网">
+                  </a>
+                  <div class="product-actions">
+                    <button class="action-btn add-to-cart" title="添加到购物车">
+                      <i class="fas fa-shopping-cart"></i>
+                    </button>
+                    <button class="action-btn add-to-wishlist" title="添加到收藏">
+                      <i class="far fa-heart"></i>
+                    </button>
+                    <button class="action-btn quick-view" title="快速查看">
+                      <i class="fas fa-eye"></i>
+                    </button>
+                  </div>
+                </div>
+                <div class="product-content">
+                  <h3 class="product-title">
+                    <a href="../product-detail/perforated-metal-sheet.html">铝合金冲孔网</a>
+                  </h3>
+                  <div class="product-meta">
+                    <span class="product-category">铝合金丝网</span>
+                    <span class="product-code">产品编号: AL-PM-001</span>
+                  </div>
+                  <div class="product-description">
+                    <p>孔型美观，透光率高，适用于建筑装饰、吊顶、隔断等场景。</p>
+                  </div>
+                  <div class="product-bottom">
+                    <div class="product-price">
+                      <span class="price">¥160.00</span>
+                      <span class="price-unit">/ 平方米</span>
+                    </div>
+                    <div class="product-stock in-stock">
+                      <i class="fas fa-check-circle"></i> 有库存
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- 产品项 11 -->
+              <div class="product-item">
+                <div class="product-image">
+                  <a href="../product-detail/wire-mesh-clips.html">
+                    <img src="../../assets/images/products/wire-mesh-clips.jpg" alt="丝网夹">
+                  </a>
+                  <div class="product-actions">
+                    <button class="action-btn add-to-cart" title="添加到购物车">
+                      <i class="fas fa-shopping-cart"></i>
+                    </button>
+                    <button class="action-btn add-to-wishlist" title="添加到收藏">
+                      <i class="far fa-heart"></i>
+                    </button>
+                    <button class="action-btn quick-view" title="快速查看">
+                      <i class="fas fa-eye"></i>
+                    </button>
+                  </div>
+                </div>
+                <div class="product-content">
+                  <h3 class="product-title">
+                    <a href="../product-detail/wire-mesh-clips.html">不锈钢丝网夹</a>
+                  </h3>
+                  <div class="product-meta">
+                    <span class="product-category">五金配件</span>
+                    <span class="product-code">产品编号: HW-CL-002</span>
+                  </div>
+                  <div class="product-description">
+                    <p>304不锈钢材质，适用于丝网固定连接，安装方便，牢固耐用。</p>
+                  </div>
+                  <div class="product-bottom">
+                    <div class="product-price">
+                      <span class="price">¥45.00</span>
+                      <span class="price-unit">/ 包(100个)</span>
+                    </div>
+                    <div class="product-stock in-stock">
+                      <i class="fas fa-check-circle"></i> 有库存
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- 产品项 12 -->
+              <div class="product-item">
+                <div class="product-image">
+                  <a href="../product-detail/gabion-mesh.html">
+                    <img src="../../assets/images/products/gabion-mesh.jpg" alt="石笼网">
+                  </a>
+                  <div class="product-actions">
+                    <button class="action-btn add-to-cart" title="添加到购物车">
+                      <i class="fas fa-shopping-cart"></i>
+                    </button>
+                    <button class="action-btn add-to-wishlist" title="添加到收藏">
+                      <i class="far fa-heart"></i>
+                    </button>
+                    <button class="action-btn quick-view" title="快速查看">
+                      <i class="fas fa-eye"></i>
+                    </button>
+                  </div>
+                </div>
+                <div class="product-content">
+                  <h3 class="product-title">
+                    <a href="../product-detail/gabion-mesh.html">镀锌石笼网</a>
+                  </h3>
+                  <div class="product-meta">
+                    <span class="product-category">镀锌铁丝网</span>
+                    <span class="product-code">产品编号: GZ-GB-001</span>
+                  </div>
+                  <div class="product-description">
+                    <p>六角网孔，结构牢固，适用于河道治理、边坡防护、挡土墙等工程。</p>
+                  </div>
+                  <div class="product-bottom">
+                    <div class="product-price">
+                      <span class="price">¥95.00</span>
+                      <span class="price-unit">/ 平方米</span>
+                    </div>
+                    <div class="product-stock in-stock">
+                      <i class="fas fa-check-circle"></i> 有库存
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <!-- 分页 -->
+            <div class="pagination-container">
+              <ul class="pagination">
+                <li class="page-item disabled">
+                  <a class="page-link" href="#" aria-label="Previous">
+                    <i class="fas fa-chevron-left"></i>
+                  </a>
+                </li>
+                <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                <li class="page-item"><a class="page-link" href="#">2</a></li>
+                <li class="page-item"><a class="page-link" href="#">3</a></li>
+                <li class="page-item">
+                  <a class="page-link" href="#" aria-label="Next">
+                    <i class="fas fa-chevron-right"></i>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <!-- 页脚 -->
+  <sailin-footer></sailin-footer>
+  
+  <!-- 返回顶部按钮 -->
+  <button class="back-to-top" id="backToTop">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+  
+  <!-- 引入JavaScript文件 -->
+  <script src="../../assets/js/header.js"></script>
+  <script src="../../assets/js/footer.js"></script>
+  <script src="../../assets/js/main.js"></script>
+  <script src="../../assets/js/products.js"></script>
+</body>
+</html>

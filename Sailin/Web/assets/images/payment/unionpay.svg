@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="40" viewBox="0 0 120 40">
+  <style>
+    .unionpay-text { font-family: Arial, sans-serif; font-size: 16px; font-weight: bold; }
+  </style>
+  
+  <!-- 背景 -->
+  <rect x="0" y="0" width="120" height="40" rx="4" ry="4" fill="white" stroke="#e6e6e6" stroke-width="1" />
+  
+  <!-- 银联标志 -->
+  <g transform="translate(10, 10)">
+    <!-- 红色部分 -->
+    <rect x="0" y="0" width="8" height="20" fill="#e21836" />
+    
+    <!-- 蓝色部分 -->
+    <rect x="8" y="0" width="8" height="20" fill="#00447c" />
+    
+    <!-- 绿色部分 -->
+    <rect x="16" y="0" width="8" height="20" fill="#007b84" />
+  </g>
+  
+  <!-- 银联文字 -->
+  <text x="35" y="25" class="unionpay-text" fill="#00447c">银联支付</text>
+</svg>

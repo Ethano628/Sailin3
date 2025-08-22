@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="40" viewBox="0 0 120 40">
+  <style>
+    .alipay-logo { fill: #00a0e9; }
+    .alipay-text { font-family: Arial, sans-serif; font-size: 16px; font-weight: bold; fill: #00a0e9; }
+  </style>
+  
+  <!-- 背景 -->
+  <rect x="0" y="0" width="120" height="40" rx="4" ry="4" fill="white" stroke="#e6e6e6" stroke-width="1" />
+  
+  <!-- 支付宝图标 -->
+  <g transform="translate(10, 10)" class="alipay-logo">
+    <path d="M20,0 C8.954,0 0,8.954 0,20 C0,31.046 8.954,40 20,40 C31.046,40 40,31.046 40,20 C40,8.954 31.046,0 20,0 Z M30,25 C27.5,27.5 22.5,30 17.5,30 C12.5,30 7.5,27.5 5,25 C2.5,22.5 0,17.5 0,12.5 C0,7.5 2.5,2.5 5,0 C7.5,-2.5 12.5,-5 17.5,-5 C22.5,-5 27.5,-2.5 30,0 C32.5,2.5 35,7.5 35,12.5 C35,17.5 32.5,22.5 30,25 Z" transform="scale(0.5)" />
+    <path d="M25,10 L15,10 L15,15 L25,15 L25,10 Z M10,20 L30,20 L30,25 L10,25 L10,20 Z" transform="scale(0.5)" />
+  </g>
+  
+  <!-- 支付宝文字 -->
+  <text x="35" y="25" class="alipay-text">支付宝</text>
+</svg>

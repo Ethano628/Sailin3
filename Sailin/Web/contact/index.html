@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>联系我们 - Sailin金属丝网与五金配件</title>
+  <meta name="description" content="联系Sailin金属丝网与五金配件，获取产品咨询、技术支持或合作机会。我们的专业团队随时为您提供帮助。">
+  <meta name="keywords" content="Sailin, 金属丝网, 五金配件, 联系我们, 客户服务, 技术支持">
+  
+  <!-- 网站图标 -->
+  <link rel="icon" href="../assets/images/favicon.ico" type="image/x-icon">
+  
+  <!-- 全局样式 -->
+  <link rel="stylesheet" href="../assets/css/variables.css">
+  <link rel="stylesheet" href="../assets/css/global.css">
+  
+  <!-- 组件样式 -->
+  <link rel="stylesheet" href="../assets/css/components.css">
+  
+  <!-- 页面特定样式 -->
+  <link rel="stylesheet" href="../assets/css/contact.css">
+  
+  <!-- 字体图标 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+  <!-- 头部导航 -->
+  <header-component></header-component>
+  
+  <!-- 页面标题区 -->
+  <section class="page-header">
+    <div class="container">
+      <h1>联系我们</h1>
+      <div class="breadcrumb">
+        <a href="../index.html">首页</a>
+        <span class="separator">/</span>
+        <span class="current">联系我们</span>
+      </div>
+    </div>
+  </section>
+  
+  <!-- 联系信息区 -->
+  <section class="contact-info-section section-padding">
+    <div class="container">
+      <div class="section-title">
+        <h2>我们随时为您提供帮助</h2>
+        <p>无论您有任何问题、需求或合作意向，我们的团队都将竭诚为您服务</p>
+      </div>
+      
+      <div class="contact-info-grid">
+        <div class="contact-info-card fade-up">
+          <div class="icon-box">
+            <i class="fas fa-map-marker-alt"></i>
+          </div>
+          <h3>公司地址</h3>
+          <p>中国浙江省宁波市北仑区大碶街道环城北路518号</p>
+          <a href="https://maps.google.com/?q=宁波市北仑区大碶街道环城北路518号" target="_blank" class="info-link">在地图上查看 <i class="fas fa-arrow-right"></i></a>
+        </div>
+        
+        <div class="contact-info-card fade-up" data-delay="200">
+          <div class="icon-box">
+            <i class="fas fa-phone-alt"></i>
+          </div>
+          <h3>电话咨询</h3>
+          <p>销售热线: +86 574 8686 8686</p>
+          <p>技术支持: +86 574 8686 8688</p>
+          <a href="tel:+8657486868686" class="info-link">立即拨打 <i class="fas fa-arrow-right"></i></a>
+        </div>
+        
+        <div class="contact-info-card fade-up" data-delay="400">
+          <div class="icon-box">
+            <i class="fas fa-envelope"></i>
+          </div>
+          <h3>电子邮件</h3>
+          <p>销售咨询: sales@sailinmetal.com</p>
+          <p>技术支持: support@sailinmetal.com</p>
+          <a href="mailto:sales@sailinmetal.com" class="info-link">发送邮件 <i class="fas fa-arrow-right"></i></a>
+        </div>
+        
+        <div class="contact-info-card fade-up" data-delay="600">
+          <div class="icon-box">
+            <i class="fas fa-clock"></i>
+          </div>
+          <h3>工作时间</h3>
+          <p>周一至周五: 9:00 - 18:00</p>
+          <p>周六: 9:00 - 12:00 (仅接听电话)</p>
+          <p>周日: 休息</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- 联系表单与地图区 -->
+  <section class="contact-form-map-section section-padding bg-light">
+    <div class="container">
+      <div class="contact-form-map-container">
+        <!-- 联系表单 -->
+        <div class="contact-form-wrapper fade-right">
+          <div class="form-header">
+            <h2>发送询盘</h2>
+            <p>填写以下表单，我们将在24小时内回复您</p>
+          </div>
+          
+          <form id="contactForm" class="contact-form">
+            <div class="form-group">
+              <label for="name">您的姓名 <span class="required">*</span></label>
+              <input type="text" id="name" name="name" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="company">公司名称</label>
+              <input type="text" id="company" name="company">
+            </div>
+            
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">电子邮箱 <span class="required">*</span></label>
+                <input type="email" id="email" name="email" required>
+              </div>
+              
+              <div class="form-group">
+                <label for="phone">电话号码 <span class="required">*</span></label>
+                <input type="tel" id="phone" name="phone" required>
+              </div>
+            </div>
+            
+            <div class="form-group">
+              <label for="subject">主题 <span class="required">*</span></label>
+              <select id="subject" name="subject" required>
+                <option value="" disabled selected>请选择咨询主题</option>
+                <option value="product">产品咨询</option>
+                <option value="price">价格咨询</option>
+                <option value="sample">样品申请</option>
+                <option value="technical">技术支持</option>
+                <option value="cooperation">合作洽谈</option>
+                <option value="other">其他</option>
+              </select>
+            </div>
+            
+            <div class="form-group">
+              <label for="message">您的需求 <span class="required">*</span></label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            
+            <div class="form-group file-upload">
+              <label for="attachment">上传附件 (可选)</label>
+              <div class="file-upload-wrapper">
+                <input type="file" id="attachment" name="attachment" class="file-upload-input">
+                <div class="file-upload-text">选择文件</div>
+                <div class="file-upload-button"><i class="fas fa-upload"></i></div>
+              </div>
+              <div class="file-info">支持格式: PDF, JPG, PNG, DOC, XLS (最大10MB)</div>
+            </div>
+            
+            <div class="form-group checkbox-group">
+              <input type="checkbox" id="privacy" name="privacy" required>
+              <label for="privacy">我已阅读并同意<a href="../privacy-policy.html" target="_blank">隐私政策</a> <span class="required">*</span></label>
+            </div>
+            
+            <div class="form-group">
+              <button type="submit" class="btn btn-primary">提交询盘</button>
+            </div>
+          </form>
+        </div>
+        
+        <!-- 地图 -->
+        <div class="map-wrapper fade-left">
+          <div class="map-container">
+            <!-- 替换为实际的地图嵌入代码 -->
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3578.0141487079835!2d121.8234!3d29.9267!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjnCsDU1JzM2LjEiTiAxMjHCsDQ5JzI0LjIiRQ!5e0!3m2!1sen!2scn!4v1620000000000!5m2!1sen!2scn" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+          
+          <div class="map-info">
+            <h3>Sailin金属丝网有限公司</h3>
+            <p><i class="fas fa-map-marker-alt"></i> 中国浙江省宁波市北仑区大碶街道环城北路518号</p>
+            <p><i class="fas fa-phone-alt"></i> +86 574 8686 8686</p>
+            <p><i class="fas fa-envelope"></i> info@sailinmetal.com</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- 全球销售网络 -->
+  <section class="global-network-section section-padding">
+    <div class="container">
+      <div class="section-title">
+        <h2>全球销售网络</h2>
+        <p>我们在全球多个国家和地区设有销售办事处，为客户提供本地化服务</p>
+      </div>
+      
+      <div class="global-network-grid">
+        <div class="network-card fade-up">
+          <div class="network-icon">
+            <i class="fas fa-globe-americas"></i>
+          </div>
+          <h3>美洲</h3>
+          <ul class="network-list">
+            <li>
+              <strong>美国办事处</strong><br>
+              电话: +1 (555) 123-4567<br>
+              邮箱: usa@sailinmetal.com
+            </li>
+            <li>
+              <strong>加拿大办事处</strong><br>
+              电话: +1 (555) 987-6543<br>
+              邮箱: canada@sailinmetal.com
+            </li>
+          </ul>
+        </div>
+        
+        <div class="network-card fade-up" data-delay="200">
+          <div class="network-icon">
+            <i class="fas fa-globe-europe"></i>
+          </div>
+          <h3>欧洲</h3>
+          <ul class="network-list">
+            <li>
+              <strong>德国办事处</strong><br>
+              电话: +49 (0) 123 456789<br>
+              邮箱: germany@sailinmetal.com
+            </li>
+            <li>
+              <strong>英国办事处</strong><br>
+              电话: +44 (0) 20 1234 5678<br>
+              邮箱: uk@sailinmetal.com
+            </li>
+          </ul>
+        </div>
+        
+        <div class="network-card fade-up" data-delay="400">
+          <div class="network-icon">
+            <i class="fas fa-globe-asia"></i>
+          </div>
+          <h3>亚太</h3>
+          <ul class="network-list">
+            <li>
+              <strong>中国总部</strong><br>
+              电话: +86 574 8686 8686<br>
+              邮箱: info@sailinmetal.com
+            </li>
+            <li>
+              <strong>澳大利亚办事处</strong><br>
+              电话: +61 (0) 2 1234 5678<br>
+              邮箱: australia@sailinmetal.com
+            </li>
+          </ul>
+        </div>
+        
+        <div class="network-card fade-up" data-delay="600">
+          <div class="network-icon">
+            <i class="fas fa-globe-africa"></i>
+          </div>
+          <h3>中东与非洲</h3>
+          <ul class="network-list">
+            <li>
+              <strong>阿联酋办事处</strong><br>
+              电话: +971 (0) 4 123 4567<br>
+              邮箱: uae@sailinmetal.com
+            </li>
+            <li>
+              <strong>南非办事处</strong><br>
+              电话: +27 (0) 11 123 4567<br>
+              邮箱: sa@sailinmetal.com
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- 常见问题 -->
+  <section class="faq-section section-padding bg-light">
+    <div class="container">
+      <div class="section-title">
+        <h2>常见问题</h2>
+        <p>以下是客户经常咨询的问题，如果您有其他疑问，请随时联系我们</p>
+      </div>
+      
+      <div class="faq-container">
+        <div class="faq-item fade-up">
+          <div class="faq-question">
+            <h3>如何获取产品报价？</h3>
+            <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+          </div>
+          <div class="faq-answer">
+            <p>您可以通过以下几种方式获取产品报价：</p>
+            <ol>
+              <li>填写本页的联系表单，注明您感兴趣的产品型号和数量</li>
+              <li>直接发送邮件至 sales@sailinmetal.com</li>
+              <li>拨打我们的销售热线 +86 574 8686 8686</li>
+            </ol>
+            <p>我们的销售团队会在24小时内回复您的询价。</p>
+          </div>
+        </div>
+        
+        <div class="faq-item fade-up" data-delay="100">
+          <div class="faq-question">
+            <h3>如何申请产品样品？</h3>
+            <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+          </div>
+          <div class="faq-answer">
+            <p>我们提供产品样品服务，您可以通过联系表单或直接联系我们的销售团队申请样品。对于大多数标准产品，我们提供免费样品（仅收取运费）；对于定制产品，可能需要支付样品费用。</p>
+          </div>
+        </div>
+        
+        <div class="faq-item fade-up" data-delay="200">
+          <div class="faq-question">
+            <h3>你们接受哪些付款方式？</h3>
+            <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+          </div>
+          <div class="faq-answer">
+            <p>我们接受以下付款方式：</p>
+            <ul>
+              <li>电汇 (T/T)</li>
+              <li>信用证 (L/C)</li>
+              <li>西联汇款</li>
+              <li>PayPal (小额订单)</li>
+            </ul>
+            <p>具体付款条件将在报价单中注明。</p>
+          </div>
+        </div>
+        
+        <div class="faq-item fade-up" data-delay="300">
+          <div class="faq-question">
+            <h3>你们的最小订购量是多少？</h3>
+            <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+          </div>
+          <div class="faq-answer">
+            <p>最小订购量因产品而异：</p>
+            <ul>
+              <li>标准产品：通常为100-500平方米</li>
+              <li>定制产品：通常为500-1000平方米</li>
+            </ul>
+            <p>我们也接受小批量订单，但价格可能会相应调整。详情请咨询我们的销售团队。</p>
+          </div>
+        </div>
+        
+        <div class="faq-item fade-up" data-delay="400">
+          <div class="faq-question">
+            <h3>你们能提供定制产品吗？</h3>
+            <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+          </div>
+          <div class="faq-answer">
+            <p>是的，我们提供各种定制服务，包括：</p>
+            <ul>
+              <li>非标准网孔尺寸和丝径</li>
+              <li>特殊材质和表面处理</li>
+              <li>定制尺寸和形状</li>
+              <li>特殊包装要求</li>
+            </ul>
+            <p>请提供您的详细需求，我们的工程师将评估可行性并提供解决方案。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- 在线客服 -->
+  <section class="online-support-section section-padding">
+    <div class="container">
+      <div class="online-support-container">
+        <div class="support-content fade-right">
+          <h2>需要即时帮助？</h2>
+          <p>我们提供多种在线客服渠道，随时为您解答问题</p>
+          <div class="support-channels">
+            <a href="https://wa.me/8657486868686" target="_blank" class="support-channel">
+              <i class="fab fa-whatsapp"></i>
+              <span>WhatsApp</span>
+            </a>
+            <a href="skype:sailinmetal?chat" class="support-channel">
+              <i class="fab fa-skype"></i>
+              <span>Skype</span>
+            </a>
+            <a href="https://t.me/sailinmetal" target="_blank" class="support-channel">
+              <i class="fab fa-telegram"></i>
+              <span>Telegram</span>
+            </a>
+            <a href="#" class="support-channel wechat-trigger">
+              <i class="fab fa-weixin"></i>
+              <span>WeChat</span>
+              <div class="wechat-qrcode">
+                <img src="../assets/images/wechat-qrcode.png" alt="Sailin WeChat QR Code">
+                <p>扫描二维码添加客服微信</p>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="support-image fade-left">
+          <img src="../assets/images/customer-support.jpg" alt="Sailin客户支持团队">
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- 页脚 -->
+  <footer-component></footer-component>
+  
+  <!-- 返回顶部按钮 -->
+  <button id="backToTop" class="back-to-top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+  
+  <!-- JavaScript文件 -->
+  <script src="../assets/js/header.js"></script>
+  <script src="../assets/js/footer.js"></script>
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/contact.js"></script>
+</body>
+</html>

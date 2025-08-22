@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <!-- 农业应用背景 -->
+  <rect width="800" height="600" fill="#f5f5f5"/>
+  
+  <!-- 天空 -->
+  <rect width="800" height="200" fill="#4682B4" opacity="0.3"/>
+  
+  <!-- 草地 -->
+  <rect y="200" width="800" height="400" fill="#4CAF50" opacity="0.2"/>
+  
+  <!-- 农场围栏 -->
+  <g transform="translate(50, 250)">
+    <!-- 围栏底部 -->
+    <rect x="0" y="150" width="700" height="10" fill="#A8A9AD"/>
+    
+    <!-- 围栏柱子 -->
+    <g fill="#A8A9AD">
+      <rect x="0" y="50" width="10" height="100"/>
+      <rect x="100" y="50" width="10" height="100"/>
+      <rect x="200" y="50" width="10" height="100"/>
+      <rect x="300" y="50" width="10" height="100"/>
+      <rect x="400" y="50" width="10" height="100"/>
+      <rect x="500" y="50" width="10" height="100"/>
+      <rect x="600" y="50" width="10" height="100"/>
+      <rect x="690" y="50" width="10" height="100"/>
+    </g>
+    
+    <!-- 围栏网格 -->
+    <g stroke="#C0C0C0" stroke-width="2">
+      <!-- 水平线 -->
+      <line x1="0" y1="70" x2="700" y2="70"/>
+      <line x1="0" y1="90" x2="700" y2="90"/>
+      <line x1="0" y1="110" x2="700" y2="110"/>
+      <line x1="0" y1="130" x2="700" y2="130"/>
+      
+      <!-- 垂直线 -->
+      <line x1="25" y1="50" x2="25" y2="150"/>
+      <line x1="50" y1="50" x2="50" y2="150"/>
+      <line x1="75" y1="50" x2="75" y2="150"/>
+      
+      <line x1="125" y1="50" x2="125" y2="150"/>
+      <line x1="150" y1="50" x2="150" y2="150"/>
+      <line x1="175" y1="50" x2="175" y2="150"/>
+      
+      <line x1="225" y1="50" x2="225" y2="150"/>
+      <line x1="250" y1="50" x2="250" y2="150"/>
+      <line x1="275" y1="50" x2="275" y2="150"/>
+      
+      <line x1="325" y1="50" x2="325" y2="150"/>
+      <line x1="350" y1="50" x2="350" y2="150"/>
+      <line x1="375" y1="50" x2="375" y2="150"/>
+      
+      <line x1="425" y1="50" x2="425" y2="150"/>
+      <line x1="450" y1="50" x2="450" y2="150"/>
+      <line x1="475" y1="50" x2="475" y2="150"/>
+      
+      <line x1="525" y1="50" x2="525" y2="150"/>
+      <line x1="550" y1="50" x2="550" y2="150"/>
+      <line x1="575" y1="50" x2="575" y2="150"/>
+      
+      <line x1="625" y1="50" x2="625" y2="150"/>
+      <line x1="650" y1="50" x2="650" y2="150"/>
+      <line x1="675" y1="50" x2="675" y2="150"/>
+    </g>
+  </g>
+  
+  <!-- 温室 -->
+  <g transform="translate(200, 100)">
+    <!-- 温室框架 -->
+    <rect x="0" y="0" width="400" height="150" fill="transparent" stroke="#A8A9AD" stroke-width="5"/>
+    
+    <!-- 温室屋顶 -->
+    <polygon points="0,0 200,50 400,0" fill="#C0C0C0" opacity="0.5"/>
+    
+    <!-- 温室网格结构 -->
+    <g stroke="#C0C0C0" stroke-width="2">
+      <!-- 垂直支架 -->
+      <line x1="50" y1="0" x2="50" y2="150"/>
+      <line x1="100" y1="0" x2="100" y2="150"/>
+      <line x1="150" y1="0" x2="150" y2="150"/>
+      <line x1="200" y1="0" x2="200" y2="150"/>
+      <line x1="250" y1="0" x2="250" y2="150"/>
+      <line x1="300" y1="0" x2="300" y2="150"/>
+      <line x1="350" y1="0" x2="350" y2="150"/>
+      
+      <!-- 水平支架 -->
+      <line x1="0" y1="30" x2="400" y2="30"/>
+      <line x1="0" y1="60" x2="400" y2="60"/>
+      <line x1="0" y1="90" x2="400" y2="90"/>
+      <line x1="0" y1="120" x2="400" y2="120"/>
+    </g>
+  </g>
+  
+  <!-- 农作物 -->
+  <g transform="translate(100, 400)">
+    <!-- 第一排作物 -->
+    <g fill="#4CAF50">
+      <circle cx="50" cy="0" r="20"/>
+      <circle cx="150" cy="0" r="20"/>
+      <circle cx="250" cy="0" r="20"/>
+      <circle cx="350" cy="0" r="20"/>
+      <circle cx="450" cy="0" r="20"/>
+      <circle cx="550" cy="0" r="20"/>
+    </g>
+    
+    <!-- 第二排作物 -->
+    <g fill="#4CAF50">
+      <circle cx="100" cy="50" r="20"/>
+      <circle cx="200" cy="50" r="20"/>
+      <circle cx="300" cy="50" r="20"/>
+      <circle cx="400" cy="50" r="20"/>
+      <circle cx="500" cy="50" r="20"/>
+      <circle cx="600" cy="50" r="20"/>
+    </g>
+    
+    <!-- 第三排作物 -->
+    <g fill="#4CAF50">
+      <circle cx="50" cy="100" r="20"/>
+      <circle cx="150" cy="100" r="20"/>
+      <circle cx="250" cy="100" r="20"/>
+      <circle cx="350" cy="100" r="20"/>
+      <circle cx="450" cy="100" r="20"/>
+      <circle cx="550" cy="100" r="20"/>
+    </g>
+  </g>
+</svg>

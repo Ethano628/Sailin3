@@ -1,0 +1,737 @@
+/* Sailin - 产品分类页样式 */
+
+/* ===== 面包屑导航 ===== */
+.breadcrumb-container {
+  background-color: var(--light-gray);
+  padding: var(--spacing-md) 0;
+  border-bottom: 1px solid var(--medium-gray);
+}
+
+.breadcrumb {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.breadcrumb li {
+  display: flex;
+  align-items: center;
+  font-size: 0.9rem;
+}
+
+.breadcrumb li:not(:last-child)::after {
+  content: '/';
+  margin: 0 var(--spacing-sm);
+  color: var(--secondary-color);
+}
+
+.breadcrumb li a {
+  color: var(--secondary-color);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+.breadcrumb li a:hover {
+  color: var(--accent-color);
+}
+
+.breadcrumb li.active {
+  color: var(--dark-gray);
+  font-weight: 500;
+}
+
+/* ===== 产品分类标题 ===== */
+.category-header {
+  padding: var(--spacing-xl) 0;
+  background-color: var(--white);
+  border-bottom: 1px solid var(--medium-gray);
+}
+
+.category-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: var(--spacing-md);
+  color: var(--dark-gray);
+}
+
+.category-header p {
+  font-size: 1.1rem;
+  color: var(--secondary-color);
+  max-width: 800px;
+}
+
+/* ===== 产品筛选和列表区域 ===== */
+.products-section {
+  padding: var(--spacing-xl) 0 var(--spacing-xxl);
+  background-color: var(--light-gray);
+}
+
+.products-container {
+  display: flex;
+  gap: var(--spacing-xl);
+}
+
+/* 筛选侧边栏 */
+.filter-sidebar {
+  width: 280px;
+  flex-shrink: 0;
+}
+
+.filter-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-md);
+}
+
+.filter-header h3 {
+  font-size: 1.3rem;
+  margin: 0;
+}
+
+.filter-toggle-mobile {
+  display: none;
+  background-color: var(--accent-color);
+  color: var(--white);
+  border: none;
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-radius: var(--border-radius-sm);
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.filter-toggle-mobile i {
+  margin-right: var(--spacing-xs);
+}
+
+.filter-body {
+  background-color: var(--white);
+  border-radius: var(--border-radius-md);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+
+.filter-group {
+  padding: var(--spacing-md);
+  border-bottom: 1px solid var(--medium-gray);
+}
+
+.filter-group:last-child {
+  border-bottom: none;
+}
+
+.filter-group h4 {
+  font-size: 1.1rem;
+  margin: 0 0 var(--spacing-md);
+  color: var(--dark-gray);
+}
+
+.filter-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.filter-list li {
+  margin-bottom: var(--spacing-sm);
+}
+
+.filter-list li:last-child {
+  margin-bottom: 0;
+}
+
+/* 复选框样式 */
+.checkbox-container {
+  display: flex;
+  align-items: center;
+  position: relative;
+  padding-left: 30px;
+  cursor: pointer;
+  font-size: 1rem;
+  user-select: none;
+  color: var(--dark-gray);
+}
+
+.checkbox-container input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+  height: 0;
+  width: 0;
+}
+
+.checkmark {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 20px;
+  width: 20px;
+  background-color: var(--white);
+  border: 1px solid var(--medium-gray);
+  border-radius: var(--border-radius-sm);
+  transition: all var(--transition-fast);
+}
+
+.checkbox-container:hover input ~ .checkmark {
+  border-color: var(--accent-color);
+}
+
+.checkbox-container input:checked ~ .checkmark {
+  background-color: var(--accent-color);
+  border-color: var(--accent-color);
+}
+
+.checkmark:after {
+  content: "";
+  position: absolute;
+  display: none;
+}
+
+.checkbox-container input:checked ~ .checkmark:after {
+  display: block;
+}
+
+.checkbox-container .checkmark:after {
+  left: 7px;
+  top: 3px;
+  width: 5px;
+  height: 10px;
+  border: solid var(--white);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+/* 价格范围滑块 */
+.price-range {
+  padding: var(--spacing-sm) 0;
+}
+
+.range-slider {
+  position: relative;
+  height: 5px;
+  margin: var(--spacing-md) 0;
+}
+
+.range-slider .slider-track {
+  position: absolute;
+  height: 5px;
+  width: 100%;
+  background-color: var(--medium-gray);
+  border-radius: 5px;
+}
+
+.range-slider input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  position: absolute;
+  width: 100%;
+  height: 5px;
+  background: transparent;
+  top: 0;
+  left: 0;
+  margin: 0;
+}
+
+.range-slider input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  background-color: var(--accent-color);
+  border-radius: 50%;
+  cursor: pointer;
+  position: relative;
+  z-index: 2;
+}
+
+.range-slider input[type="range"]::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  background-color: var(--accent-color);
+  border-radius: 50%;
+  cursor: pointer;
+  position: relative;
+  z-index: 2;
+  border: none;
+}
+
+.price-inputs {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: var(--spacing-md);
+}
+
+.price-inputs .field {
+  display: flex;
+  align-items: center;
+  width: 45%;
+}
+
+.price-inputs .field span {
+  margin-right: var(--spacing-xs);
+  color: var(--dark-gray);
+}
+
+.price-inputs input {
+  width: 100%;
+  padding: var(--spacing-xs) var(--spacing-sm);
+  border: 1px solid var(--medium-gray);
+  border-radius: var(--border-radius-sm);
+  font-size: 0.9rem;
+}
+
+.price-inputs .separator {
+  color: var(--dark-gray);
+}
+
+/* 筛选按钮 */
+.filter-actions {
+  display: flex;
+  gap: var(--spacing-sm);
+  margin-top: var(--spacing-md);
+}
+
+.filter-actions .btn {
+  flex: 1;
+  font-size: 0.9rem;
+  padding: var(--spacing-sm) var(--spacing-md);
+}
+
+/* 产品列表区域 */
+.products-list-container {
+  flex: 1;
+}
+
+/* 排序和视图切换 */
+.products-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--white);
+  padding: var(--spacing-md);
+  border-radius: var(--border-radius-md);
+  margin-bottom: var(--spacing-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.products-count {
+  font-size: 0.9rem;
+  color: var(--secondary-color);
+}
+
+.products-count strong {
+  color: var(--dark-gray);
+}
+
+.products-sort {
+  display: flex;
+  align-items: center;
+}
+
+.products-sort label {
+  margin-right: var(--spacing-sm);
+  font-size: 0.9rem;
+  color: var(--dark-gray);
+}
+
+.sort-select {
+  padding: var(--spacing-xs) var(--spacing-sm);
+  border: 1px solid var(--medium-gray);
+  border-radius: var(--border-radius-sm);
+  background-color: var(--white);
+  font-size: 0.9rem;
+  color: var(--dark-gray);
+  cursor: pointer;
+}
+
+.view-switcher {
+  display: flex;
+  gap: var(--spacing-xs);
+}
+
+.view-btn {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--white);
+  border: 1px solid var(--medium-gray);
+  border-radius: var(--border-radius-sm);
+  color: var(--secondary-color);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.view-btn:hover {
+  color: var(--accent-color);
+  border-color: var(--accent-color);
+}
+
+.view-btn.active {
+  background-color: var(--accent-color);
+  color: var(--white);
+  border-color: var(--accent-color);
+}
+
+/* 产品列表 */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--spacing-lg);
+  margin-bottom: var(--spacing-xl);
+}
+
+.products-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+  margin-bottom: var(--spacing-xl);
+}
+
+.product-item {
+  background-color: var(--white);
+  border-radius: var(--border-radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.product-item:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+}
+
+.product-image {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-normal);
+}
+
+.product-item:hover .product-image img {
+  transform: scale(1.05);
+}
+
+.product-badges {
+  position: absolute;
+  top: var(--spacing-sm);
+  left: var(--spacing-sm);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+  z-index: 2;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 8px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  border-radius: var(--border-radius-sm);
+  color: var(--white);
+}
+
+.badge-new {
+  background-color: var(--accent-color);
+}
+
+.badge-sale {
+  background-color: var(--error-color);
+}
+
+.badge-hot {
+  background-color: var(--warning-color);
+}
+
+.product-actions {
+  position: absolute;
+  top: var(--spacing-sm);
+  right: var(--spacing-sm);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+  z-index: 2;
+  opacity: 0;
+  transform: translateX(10px);
+  transition: all var(--transition-fast);
+}
+
+.product-item:hover .product-actions {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.action-btn {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--white);
+  border: none;
+  border-radius: 50%;
+  color: var(--dark-gray);
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition-fast);
+}
+
+.action-btn:hover {
+  background-color: var(--accent-color);
+  color: var(--white);
+  transform: scale(1.1);
+}
+
+.product-content {
+  padding: var(--spacing-md);
+}
+
+.product-title {
+  font-size: 1.2rem;
+  margin: 0 0 var(--spacing-xs);
+  line-height: 1.4;
+}
+
+.product-title a {
+  color: var(--dark-gray);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+.product-title a:hover {
+  color: var(--accent-color);
+}
+
+.product-meta {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: var(--spacing-sm);
+  font-size: 0.85rem;
+  color: var(--secondary-color);
+}
+
+.product-description {
+  margin-bottom: var(--spacing-md);
+  font-size: 0.95rem;
+  color: var(--dark-gray);
+  line-height: 1.5;
+}
+
+.product-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.product-price {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: var(--spacing-xs);
+}
+
+.price {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--accent-color);
+}
+
+.price-old {
+  font-size: 1rem;
+  color: var(--secondary-color);
+  text-decoration: line-through;
+}
+
+.price-unit {
+  font-size: 0.85rem;
+  color: var(--secondary-color);
+}
+
+.product-stock {
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+}
+
+.product-stock.in-stock {
+  color: var(--success-color);
+}
+
+.product-stock.out-of-stock {
+  color: var(--error-color);
+}
+
+.product-stock i {
+  margin-right: var(--spacing-xs);
+}
+
+/* 列表视图样式 */
+.products-list .product-item {
+  display: flex;
+  height: auto;
+}
+
+.products-list .product-image {
+  width: 280px;
+  height: 220px;
+  flex-shrink: 0;
+}
+
+.products-list .product-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.products-list .product-description {
+  flex: 1;
+  margin-bottom: var(--spacing-md);
+}
+
+/* 分页 */
+.pagination-container {
+  display: flex;
+  justify-content: center;
+  margin-top: var(--spacing-xl);
+}
+
+.pagination {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  gap: var(--spacing-xs);
+}
+
+.page-item {
+  margin: 0;
+}
+
+.page-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: var(--white);
+  border: 1px solid var(--medium-gray);
+  border-radius: var(--border-radius-sm);
+  color: var(--dark-gray);
+  text-decoration: none;
+  transition: all var(--transition-fast);
+}
+
+.page-link:hover {
+  background-color: var(--light-gray);
+  border-color: var(--accent-color);
+  color: var(--accent-color);
+}
+
+.page-item.active .page-link {
+  background-color: var(--accent-color);
+  border-color: var(--accent-color);
+  color: var(--white);
+}
+
+.page-item.disabled .page-link {
+  background-color: var(--light-gray);
+  border-color: var(--medium-gray);
+  color: var(--medium-gray);
+  cursor: not-allowed;
+}
+
+/* ===== 响应式设计 ===== */
+@media (max-width: 1200px) {
+  .products-grid {
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  }
+}
+
+@media (max-width: 992px) {
+  .products-container {
+    flex-direction: column;
+  }
+  
+  .filter-sidebar {
+    width: 100%;
+  }
+  
+  .filter-header {
+    margin-bottom: var(--spacing-sm);
+  }
+  
+  .filter-toggle-mobile {
+    display: block;
+  }
+  
+  .filter-body {
+    display: none;
+  }
+  
+  .filter-body.active {
+    display: block;
+  }
+  
+  .products-list .product-item {
+    flex-direction: column;
+  }
+  
+  .products-list .product-image {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .category-header h1 {
+    font-size: 2rem;
+  }
+  
+  .products-toolbar {
+    flex-wrap: wrap;
+    gap: var(--spacing-md);
+  }
+  
+  .products-count {
+    width: 100%;
+    margin-bottom: var(--spacing-sm);
+  }
+  
+  .products-grid {
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  }
+}
+
+@media (max-width: 576px) {
+  .products-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .products-sort {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--spacing-xs);
+  }
+  
+  .products-toolbar {
+    padding: var(--spacing-sm);
+  }
+  
+  .product-meta {
+    flex-direction: column;
+    gap: var(--spacing-xs);
+  }
+  
+  .product-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--spacing-sm);
+  }
+}

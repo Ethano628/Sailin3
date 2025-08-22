@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300">
+  <style>
+    .filter-mesh { stroke: #7f8c8d; stroke-width: 0.8; fill: none; }
+    .filter-mesh-fine { stroke: #95a5a6; stroke-width: 0.5; }
+    .filter-highlight { stroke: #3498db; stroke-width: 1.2; fill: rgba(52, 152, 219, 0.1); }
+    .product-title { font-family: Arial, sans-serif; font-size: 16px; fill: #2c3e50; text-anchor: middle; }
+  </style>
+  
+  <!-- 背景 -->
+  <rect x="0" y="0" width="300" height="300" fill="#f9f9f9" rx="5" ry="5"/>
+  
+  <!-- 过滤网 -->
+  <g transform="translate(50, 50)">
+    <!-- 主网格 -->
+    <g class="filter-mesh">
+      <!-- 水平线 -->
+      <path d="M0,0 L200,0" />
+      <path d="M0,10 L200,10" />
+      <path d="M0,20 L200,20" />
+      <path d="M0,30 L200,30" />
+      <path d="M0,40 L200,40" />
+      <path d="M0,50 L200,50" />
+      <path d="M0,60 L200,60" />
+      <path d="M0,70 L200,70" />
+      <path d="M0,80 L200,80" />
+      <path d="M0,90 L200,90" />
+      <path d="M0,100 L200,100" />
+      <path d="M0,110 L200,110" />
+      <path d="M0,120 L200,120" />
+      <path d="M0,130 L200,130" />
+      <path d="M0,140 L200,140" />
+      <path d="M0,150 L200,150" />
+      <path d="M0,160 L200,160" />
+      <path d="M0,170 L200,170" />
+      <path d="M0,180 L200,180" />
+      <path d="M0,190 L200,190" />
+      <path d="M0,200 L200,200" />
+      
+      <!-- 垂直线 -->
+      <path d="M0,0 L0,200" />
+      <path d="M10,0 L10,200" />
+      <path d="M20,0 L20,200" />
+      <path d="M30,0 L30,200" />
+      <path d="M40,0 L40,200" />
+      <path d="M50,0 L50,200" />
+      <path d="M60,0 L60,200" />
+      <path d="M70,0 L70,200" />
+      <path d="M80,0 L80,200" />
+      <path d="M90,0 L90,200" />
+      <path d="M100,0 L100,200" />
+      <path d="M110,0 L110,200" />
+      <path d="M120,0 L120,200" />
+      <path d="M130,0 L130,200" />
+      <path d="M140,0 L140,200" />
+      <path d="M150,0 L150,200" />
+      <path d="M160,0 L160,200" />
+      <path d="M170,0 L170,200" />
+      <path d="M180,0 L180,200" />
+      <path d="M190,0 L190,200" />
+      <path d="M200,0 L200,200" />
+    </g>
+    
+    <!-- 细网格 - 在主网格的基础上添加更细的网格 -->
+    <g class="filter-mesh-fine">
+      <!-- 水平细线 -->
+      <path d="M0,5 L200,5" />
+      <path d="M0,15 L200,15" />
+      <path d="M0,25 L200,25" />
+      <path d="M0,35 L200,35" />
+      <path d="M0,45 L200,45" />
+      <path d="M0,55 L200,55" />
+      <path d="M0,65 L200,65" />
+      <path d="M0,75 L200,75" />
+      <path d="M0,85 L200,85" />
+      <path d="M0,95 L200,95" />
+      <path d="M0,105 L200,105" />
+      <path d="M0,115 L200,115" />
+      <path d="M0,125 L200,125" />
+      <path d="M0,135 L200,135" />
+      <path d="M0,145 L200,145" />
+      <path d="M0,155 L200,155" />
+      <path d="M0,165 L200,165" />
+      <path d="M0,175 L200,175" />
+      <path d="M0,185 L200,185" />
+      <path d="M0,195 L200,195" />
+      
+      <!-- 垂直细线 -->
+      <path d="M5,0 L5,200" />
+      <path d="M15,0 L15,200" />
+      <path d="M25,0 L25,200" />
+      <path d="M35,0 L35,200" />
+      <path d="M45,0 L45,200" />
+      <path d="M55,0 L55,200" />
+      <path d="M65,0 L65,200" />
+      <path d="M75,0 L75,200" />
+      <path d="M85,0 L85,200" />
+      <path d="M95,0 L95,200" />
+      <path d="M105,0 L105,200" />
+      <path d="M115,0 L115,200" />
+      <path d="M125,0 L125,200" />
+      <path d="M135,0 L135,200" />
+      <path d="M145,0 L145,200" />
+      <path d="M155,0 L155,200" />
+      <path d="M165,0 L165,200" />
+      <path d="M175,0 L175,200" />
+      <path d="M185,0 L185,200" />
+      <path d="M195,0 L195,200" />
+    </g>
+    
+    <!-- 过滤效果高亮 -->
+    <g class="filter-highlight">
+      <!-- 模拟过滤效果的圆形区域 -->
+      <circle cx="100" cy="100" r="70" />
+      
+      <!-- 模拟过滤的颗粒 -->
+      <circle cx="70" cy="80" r="3" fill="#e74c3c" />
+      <circle cx="120" cy="60" r="2" fill="#e74c3c" />
+      <circle cx="90" cy="130" r="2.5" fill="#e74c3c" />
+      <circle cx="140" cy="110" r="2" fill="#e74c3c" />
+      <circle cx="60" cy="120" r="1.5" fill="#e74c3c" />
+    </g>
+  </g>
+  
+  <!-- 产品名称 -->
+  <text x="150" y="280" class="product-title">精密过滤网 - 高效过滤</text>
+</svg>
